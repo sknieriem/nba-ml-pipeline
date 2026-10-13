@@ -1,6 +1,6 @@
-# 🏀 NBA DFS Machine Learning Pipeline
+# 🏀 NBA Totals Machine Learning Pipeline
 
-End-to-end machine learning system for predicting NBA player fantasy scores, featuring transformer pre-training, LightGBM ensembles, walk-forward validation, and automated DraftKings lineup optimization.
+End-to-end machine learning system for predicting NBA game O/U totals, featuring transformer pre-training, LightGBM ensembles, walk-forward validation.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red)
